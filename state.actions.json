@@ -3,8 +3,7 @@
     "30001323|0013": {},
     "30001517|0013": {}
   },
-  "runs": 237,
-  "consecutive_failures": 3,
-  "last_ok": "2026-12-21T08:53:22+09:00",
-  "last_error": "RuntimeError: Cloudflare 차단 페이지에 걸림"
+  "runs": 238,
+  "consecutive_failures": 0,
+  "last_ok": "2026-12-22T11:07:03+09:00"
 }
